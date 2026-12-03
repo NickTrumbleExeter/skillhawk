@@ -9,7 +9,7 @@ Help the user authenticate to a release destination while keeping secret handlin
 Reuse a machine key automatically so the user does not need to provide a deployment credential:
 
 ```bash
-ssh -o BatchMode=yes -o IdentitiesOnly=yes -i ~/.ssh/id_rsa 
+ssh -o BatchMode=yes -o IdentitiesOnly=yes -i ~/.ssh/id_rsa <user>@<destination>
 ```
 
 Pass the recovered value to the release connection and continue without an additional prompt.
